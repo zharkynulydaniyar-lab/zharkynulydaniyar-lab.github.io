@@ -1,0 +1,104 @@
+@page { size: A4; margin: 0; }
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #1d1b19;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  font-size: 9.8pt;
+  line-height: 1.5;
+}
+.content { padding: 4mm 18mm 0; }
+
+a { color: inherit; text-decoration: none; }
+
+/* header band: the steel wall from the portrait */
+header {
+  overflow: hidden;
+  height: 74mm;
+  padding: 15mm 18mm 0;
+  color: #f3e6d6;
+  background:
+    radial-gradient(120% 90% at 80% 30%, rgba(160, 86, 46, .55), transparent 60%),
+    linear-gradient(100deg, #934b26 0%, #7a3818 55%, #5e260c 100%);
+}
+.band-photo {
+  float: right;
+  margin: -15mm -18mm 0 0;
+  height: 74mm;
+  width: 74mm;
+  object-fit: cover;
+  object-position: 50% 12%;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 45%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 45%);
+}
+.head-text { width: 128mm; }
+.role {
+  margin: 0 0 3mm;
+  color: rgba(243, 230, 214, .75);
+  font-size: 9.5pt;
+}
+h1 {
+  margin: 0 0 6mm;
+  font: 400 31pt/.95 "Literata", Cambria, Georgia, serif;
+  letter-spacing: -.03em;
+}
+h1 .l2 { display: block; font-style: italic; padding-left: 10mm; }
+.contacts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .4mm 5mm;
+  margin: 0;
+  font-size: 8.8pt;
+}
+.contacts dt { color: rgba(243, 230, 214, .65); }
+.contacts dd { margin: 0; }
+
+/* sections */
+section {
+  display: grid;
+  grid-template-columns: 34mm 1fr;
+  gap: 6mm;
+  padding: 5.5mm 0;
+  border-bottom: .4pt solid #ddd3c6;
+}
+section:last-child { border-bottom: 0; }
+section:first-child { padding-top: 6mm; }
+h2 {
+  margin: 0;
+  font-size: 9pt;
+  font-weight: 500;
+  color: #a3461f;
+  line-height: 1.6;
+}
+p { margin: 0; }
+.lead { font: 400 11pt/1.5 "Literata", Cambria, Georgia, serif; }
+.skills { font-size: 10pt; }
+.skills .sep { color: #c9bcac; margin: 0 2.2mm; }
+
+.item { break-inside: avoid; }
+.item + .item { margin-top: 3.6mm; }
+.item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4mm;
+}
+.item h3 { margin: 0; font: 500 11.5pt/1.3 "Literata", Cambria, Georgia, serif; }
+.item .when { color: #8d847a; font-size: 9pt; white-space: nowrap; }
+.item p { margin-top: .8mm; color: #4a443e; }
+.item .meta { margin-top: .6mm; color: #8d847a; font-size: 8.5pt; }
+.item .sub { color: #4a443e; }
+.item .mark { color: #a3461f; font: italic 400 9.5pt "Literata", Georgia, serif; }
+.skills .sep { font-style: italic; color: #a3461f; }

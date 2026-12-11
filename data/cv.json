@@ -1,0 +1,188 @@
+{
+  "defaultLang": "kk",
+  "languages": ["kk", "ru", "en"],
+
+  "person": {
+    "name": {
+      "kk": "Жарқынұлы Данияр",
+      "ru": "Жарқынұлы Данияр",
+      "en": "Daniyar Zharkynuly"
+    },
+    "title": {
+      "kk": "IT маманы | Веб-әзірлеу және ақпараттық жүйелер",
+      "ru": "IT-специалист | Веб-разработка и информационные системы",
+      "en": "IT Specialist | Web Development and Information Systems"
+    },
+    "cities": {
+      "kk": "Алматы / Семей",
+      "ru": "Алматы / Семей",
+      "en": "Almaty / Semey"
+    },
+    "email": "zharkynulydaniyar@gmail.com",
+    "phone": "+7 705 842 28 55",
+    "github": {
+      "username": "zharkynulydaniyar-lab",
+      "url": "https://github.com/zharkynulydaniyar-lab"
+    },
+    "photo": "assets/photo.jpg",
+    "heroPhoto": "assets/photo-hero.jpg"
+  },
+
+  "profile": {
+    "kk": "Python және Django арқылы веб-қосымшалар жасаймын. Оқу орындары мен ұйымдардың жұмысына арналған ақпараттық жүйелерді жобалап, идеяны жұмыс істейтін прототипке айналдыра аламын.",
+    "ru": "Создаю веб-приложения на Python и Django. Проектирую информационные системы для работы учебных заведений и организаций и могу превратить идею в работающий прототип.",
+    "en": "I build web applications with Python and Django. I design information systems for educational institutions and organisations and can turn an idea into a working prototype."
+  },
+
+  "skills": ["Python", "Django", "SQL", "SQLite", "HTML/CSS", "JavaScript", "Git", "Linux"],
+
+  "projects": [
+    {
+      "name": "MedDonor",
+      "tags": {
+        "kk": ["Жергілікті прототип", "Python", "Django", "SQLite"],
+        "ru": ["Локальный прототип", "Python", "Django", "SQLite"],
+        "en": ["Local prototype", "Python", "Django", "SQLite"]
+      },
+      "description": {
+        "kk": "Донорлар мен ұйымдарға арналған жергілікті Django/SQLite прототипі. Ұйым сұраныс жариялайды, донор оған жауап береді, ал өтінімнің мәртебесі жүйеде көрініп тұрады.",
+        "ru": "Локальный прототип на Django/SQLite для доноров и организаций. Организация публикует запрос, донор откликается на него, а статус заявки отображается в системе.",
+        "en": "A local Django/SQLite prototype for donors and organisations. An organisation posts a request, a donor responds to it, and the status of the application is shown in the system."
+      }
+    },
+    {
+      "name": "UniAllOne",
+      "tags": {
+        "kk": ["Командалық жоба", "Веб-прототип"],
+        "ru": ["Командный проект", "Веб-прототип"],
+        "en": ["Team project", "Web prototype"]
+      },
+      "description": {
+        "kk": "Жатақхананың күнделікті жұмысына арналған командалық веб-прототип. Ақау туралы хабарлау, оның мәртебесін бақылау және кір жууға кезек алу сценарийлері бар.",
+        "ru": "Командный веб-прототип для повседневной работы общежития. Включает сценарии: сообщить о неисправности, отследить её статус и записаться в очередь на стирку.",
+        "en": "A team web prototype for everyday dormitory operations. It covers reporting a fault, tracking its status and booking a place in the laundry queue."
+      }
+    },
+    {
+      "name": "SEZIM AI",
+      "tags": {
+        "kk": ["Хакатон", "Командалық жоба", "Прототип"],
+        "ru": ["Хакатон", "Командный проект", "Прототип"],
+        "en": ["Hackathon", "Team project", "Prototype"]
+      },
+      "description": {
+        "kk": "Көру қабілеті төмен адамдарға арналған командалық хакатон прототипі. Менің үлесім: жобаның төрт тілдегі таныстырылымын дайындауға қатыстым.",
+        "ru": "Командный хакатон-прототип для людей с нарушениями зрения. Мой вклад: участие в подготовке презентации проекта на четырёх языках.",
+        "en": "A team hackathon prototype for people with low vision. My contribution: helping prepare the project presentation in four languages."
+      }
+    }
+  ],
+
+  "education": [
+    {
+      "org": {
+        "kk": "Алматы технологиялық университеті",
+        "ru": "Алматинский технологический университет",
+        "en": "Almaty Technological University"
+      },
+      "degree": {
+        "kk": "Бакалавриат",
+        "ru": "Бакалавриат",
+        "en": "Bachelor's degree"
+      },
+      "field": {
+        "kk": "«Есептеу техникасы және бағдарламалық қамтамасыз ету»",
+        "ru": "«Вычислительная техника и программное обеспечение»",
+        "en": "Computer Engineering and Software"
+      },
+      "period": "2024 – 2027",
+      "note": {
+        "kk": "Оқу жалғасуда",
+        "ru": "Обучение продолжается",
+        "en": "Currently studying"
+      }
+    },
+    {
+      "org": {
+        "kk": "Колледж",
+        "ru": "Колледж",
+        "en": "College"
+      },
+      "degree": null,
+      "field": null,
+      "period": "2020 – 2024",
+      "note": {
+        "kk": "Үздік диплом",
+        "ru": "Диплом с отличием",
+        "en": "Diploma with honours"
+      }
+    }
+  ],
+
+  "experience": [],
+  "certificates": [],
+  "spokenLanguages": [],
+
+  "ui": {
+    "kk": {
+      "pageTitle": "Жарқынұлы Данияр — IT маманы",
+      "metaDescription": "Жарқынұлы Данияр: веб-әзірлеу және ақпараттық жүйелер бойынша IT маманы. Резюме.",
+      "downloadPdf": "PDF жүктеу",
+      "languageLabel": "Тіл",
+      "profile": "Профиль",
+      "skills": "Дағдылар",
+      "projects": "Жобалар",
+      "education": "Білім",
+      "experience": "Жұмыс тәжірибесі",
+      "certificates": "Сертификаттар",
+      "spokenLanguages": "Тілдер",
+      "email": "Email",
+      "phone": "Телефон",
+      "github": "GitHub",
+      "location": "Қала",
+      "footer": "Резюме · 2026",
+      "contactCta": "Байланысайық",
+      "contactText": "Жұмыс немесе стажировка ұсынысы болса, жазыңыз."
+    },
+    "ru": {
+      "pageTitle": "Жарқынұлы Данияр — IT-специалист",
+      "metaDescription": "Жарқынұлы Данияр: IT-специалист в области веб-разработки и информационных систем. Резюме.",
+      "downloadPdf": "Скачать PDF",
+      "languageLabel": "Язык",
+      "profile": "Профиль",
+      "skills": "Навыки",
+      "projects": "Проекты",
+      "education": "Образование",
+      "experience": "Опыт работы",
+      "certificates": "Сертификаты",
+      "spokenLanguages": "Языки",
+      "email": "Email",
+      "phone": "Телефон",
+      "github": "GitHub",
+      "location": "Город",
+      "footer": "Резюме · 2026",
+      "contactCta": "Давайте свяжемся",
+      "contactText": "Если есть предложение о работе или стажировке, напишите."
+    },
+    "en": {
+      "pageTitle": "Daniyar Zharkynuly — IT Specialist",
+      "metaDescription": "Daniyar Zharkynuly: IT specialist in web development and information systems. Résumé.",
+      "downloadPdf": "Download PDF",
+      "languageLabel": "Language",
+      "profile": "Profile",
+      "skills": "Skills",
+      "projects": "Projects",
+      "education": "Education",
+      "experience": "Work experience",
+      "certificates": "Certificates",
+      "spokenLanguages": "Languages",
+      "email": "Email",
+      "phone": "Phone",
+      "github": "GitHub",
+      "location": "Location",
+      "footer": "Résumé · 2026",
+      "contactCta": "Let's talk",
+      "contactText": "If you have a job or internship opportunity, get in touch."
+    }
+  }
+}

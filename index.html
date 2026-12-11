@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7a3818">
+  <title>Жарқынұлы Данияр — IT маманы</title>
+  <meta name="description" content="Жарқынұлы Данияр: веб-әзірлеу және ақпараттық жүйелер бойынша IT маманы. Резюме.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%238a4423'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-size='36' fill='%23f3e6d6' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-photo" id="heroPhoto" src="assets/photo-hero.jpg" width="710" height="1060" alt="">
+    <div class="grain" aria-hidden="true"></div>
+
+    <nav class="bar wrap" aria-label="Language">
+      <span class="mono-mark" aria-hidden="true">DZ</span>
+      <div class="lang" role="group" id="langSwitch" aria-label="Тіл">
+        <button type="button" data-lang="kk">Қаз</button>
+        <button type="button" data-lang="ru">Рус</button>
+        <button type="button" data-lang="en">Eng</button>
+      </div>
+    </nav>
+
+    <div class="hero-body wrap">
+      <p class="role" id="title"></p>
+      <h1 id="name"></h1>
+      <dl class="contacts" id="contacts"></dl>
+      <a class="pdf" id="pdfBtn" href="pdf/Daniyar_CV_KK.pdf" download="Daniyar_CV_KK.pdf">
+        <span class="pdfLabel"></span><span class="pdf-arrow" aria-hidden="true">↓</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main"></main>
+
+  <section class="outro" aria-labelledby="ctaTitle">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="wrap outro-inner">
+      <h2 class="outro-kicker" id="ctaTitle"></h2>
+      <p class="outro-text" id="ctaText"></p>
+      <a class="outro-mail" id="ctaMail" href="#"></a>
+      <div class="outro-row">
+        <a id="ctaPhone" href="#"></a>
+        <a id="ctaGit" href="#" target="_blank" rel="noopener"></a>
+        <a class="pdf pdf-light" id="pdfBtn2" href="pdf/Daniyar_CV_KK.pdf" download="Daniyar_CV_KK.pdf">
+          <span class="pdfLabel"></span><span class="pdf-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <p class="foot" id="footer"></p>
+    </div>
+  </section>
+
+  <noscript><p class="wrap">PDF: <a href="pdf/Daniyar_CV_KK.pdf">KK</a> · <a href="pdf/Daniyar_CV_RU.pdf">RU</a> · <a href="pdf/Daniyar_CV_EN.pdf">EN</a></p></noscript>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
